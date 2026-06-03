@@ -4,7 +4,7 @@ Nộp kèm thin SPEC cuối Day 05.
 
 ## 1. Nhóm và track
 
-**Tên nhóm:** *(nhóm điền tên)*  
+**Tên nhóm:** 4 chàng lính ngự lâm  
 **Track:** D — Personal Finance  
 **Product/app đã chọn:** Sổ Thu Chi MISA (MISA Money Keeper) — app quản lý tài chính cá nhân, 5M+ users, 4.4⭐ Google Play  
 **Build slice đang nghĩ:** AI Chatbot ReAct Agent vừa hỗ trợ CSKH (trả lời câu hỏi thường gặp, tra cứu trạng thái tài khoản) vừa cung cấp spending insights (phân tích chi tiêu, so sánh tháng, cảnh báo bất thường) — thay thế chatbot rule-based hiện tại "cực kỳ ngu" và bổ sung khả năng phân tích mà báo cáo tĩnh không làm được.
