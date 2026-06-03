@@ -1,0 +1,707 @@
+(Người dùng ẩn danh): Lần trước cập nhật thì khó sử dụng, lần này cập nhật thì mất luôn dữ liệu một số thông tin đã lưu của phần tính lãi vay.
+
+Anh Tuấn Nguyễn: xuất dữ liêu quá lâu ( 30p vẫn chưa có ), ko gửi trực tiếp qua ứng dụng khác như zalo,... mà lại gửi qua mail ( nhận quá lâu ). tên file xuất ko tưn đặt đc chỉ có tên là số năm ( 2026 ) ko chuyên nghiệp càng update càng tệ
+
+thang ong viet: đã thanh toán duy trì tài khoản premium mà vẫn tự hết hạn. gọi điện, nhắn tin đều không ai trả lời. sử dụng tài khoản premium vẫn quảng cáo suốt. thêm hạng mục thu/chi mà mỗi lần nâng cấp đều bị mất. khuyến nghị không nên tải app, app rác
+
+Pham Anh Tu: sau 1 thời gian xài premium quay lại bản thường thì quảng cáo liên tục, app cứ mở là crash, thành ra muốn ghi chép cũng khó, siêu tệ
+
+Thơ Hoàng: App đơ chậm kinh khủng
+
+Văn Toàn Dương: mở là đòi đăng nhập google, mà nhập pass thì lại báo có tk rồi... nhập sđt cũng ko cho. phí tiền thật
+
+Tân Tân: áp lỗi quay quay, không thể đăng nhập mấy ngày nay rồi
+
+Nguyễn Ngọc Hải: càng cập nhật càng lag. tôi dùng fold 5 mà sài bản premium lag giật loạn lên. mỗi thao tác mất 2 3s
+
+Tiger Nguyen: ứng dụng bị lỗi phần nhập đối tượng thu chi ko nhập đc, đã gửi mail báo lỗi 3 ngày mà chưa thấy xử lý, cug ko thấy phản hồi, nhắn tin mess cug ko thấy hỗ trợ.
+
+Phú Đỗ: cái quảng cáo dùng giao diện tối nên để cùng lắm một ngày hiện một lần thôi lần nào Mở app lên cũng hiện rất phiền phức ! giao diện phức tạp khó sử dụng. app hay lỗi quay vòng
+
+Minh Nguyễn Lê Trung: dạo này quảng cáo quá nhiều, rất phiền, dù mình sài bản trả phí
+
+Lam Tran Dang: Premium vẫn có quảng cáo là sao????
+
+Hyson Chan: app lỗi liên tục, đồng bộ không ổn định như trước. Mình vẫn đóng tiền để xài tài khoản V1 mà cuối cùng nhận lại app lỗi. liên hệ CSKH thì 3 ngày mới phản hồi. Dịch vụ thật tệ
+
+HANG TRAN DIEU: Mua bản quyền gì app lỗi liên tục là sao??? Cứ vài 3 tháng lỗi ko đăng nhâp dc phải gỡ ra cài lai luôn. 😭
+
+tuấn 3k: sau khi tải bản cập nhật ứng dụng ko sd dc
+
+Tô Thuận: Ko xóa tk đc
+
+Thuận Đỗ: dùng 6 tháng, tự dưng nay vào bắt đăng nhập lại. đăng nhập lại đúng email cũ vẫn dùng từ đầu thì như tạo tài khoản mới, mất hết tất cả dữ liệu trong 6 tháng
+
+Trọng Chiến: Bản cập nhật mới không tự biến động số dư sau mỗi lần ghi chép. Phải đóng app - mở lại mới thay đổi số dư. Ko có kênh chính thức để gửi phản ánh, viết bài góp ý 1 cách lịch sự trên Fanpage thì bị từ chối.
+
+Nghĩa Thái Thủ: Update mới, giao diện mới xong thì dễ crash, bị logout thường xuyên, cũng như đợi rất lâu để chuyển qua nguồn tiền khác! lại thay đổi giao diện không cho phép người dùng chỉnh sửa, rất khó chịu!
+
+Luu Phuc: 1 sao là xứng đáng, mới ghi đến tk thứ 2 là đã muốn đớp tiền của người dùng rồi
+
+Luyến Nguyễn Thị: bản cập nhật t3.2026 quá tệ. bước tụt lùi. ghi chép ko trừ tổng còn lại.
+
+NGỌC KHÁNH QUÁCH: không thể thêm thu chi, liên tục báo lỗi. Mình đăng kí gói 1 năm 149k. May là không đăng kí trọn đời. Hàng Việt mà làm ăn chán đời. Nhắn tin thì không rep. Khuyên mọi người dùng app khác nhé, App này quảng cáo rầm rộ nhưng thất vọng quá
+
+Hòa Nguyễn: cứ bị out ra khỏi ứng bắt đăng nhập lại. hôm qua chốt đúng hết số dư các tài khoản. hnay đăng nhập vào tất cả ví , tk lệch. ko có gì đúng cả. Tệ thực sự
+
+Ly Ly Trần Nguyễn: Mua gói premium nhưng đăng nhập thiết bị khác thì số liệu cũng khác. Gửi mail từ 12/1/2026 đến nay 10 ngày k tloi. Ib messenger thì toàn né hoặc tn tự động tloi vô nghĩa.
+
+Người dùng Google: bắt xác nhận chính sách mà không cho khách lựa chọn, nếu k thì k đc dùng. hy vọng hãng này sớm ngày bị phạt như app Z
+
+Mauxanh Tc: Từ ngày 06/2 đến nay không đồng bộ được dữ liệu. Nhắn tin hẹn 3 - 5 ngày xử lý mà tới nay chưa thấy!
+
+NGUYEN TIEN: Mọi người cân nhắc khi mua tài khoản premium. Lỗi đồng bộ ở 2 điện thoại: samsung và iphone: đăng nhập 1 tài khoản nhưng dữ liệu hiển thị khác nhau. Mình đã nhắn tin hỏi fanpage và được hướng dẫn gửi lỗi thông qua tính năng góp ý với nhà phát triển từ 15/12/2025, nhưng đến nay 01/02/2026 lỗi chưa sửa được, nhắn tin hỏi fanpage nhiều lần cũng không được phản hồi khi nào sửa xong. Vừa tốn tiền, vừa tốn thời gian hỏi và chờ đợi mà không sử dụng được.
+
+Trần Anh Tuấn: thử gõ 8÷4×3 trong phần chi tiền xem ra bao nhiêu? 0.67
+
+Hiếu Trọng: Mất dữ liệu ghi chép không rõ lý do
+
+Cường Nguyễn: Quảng cáo nhiều quá ghét
+
+ky huy: như lon
+
+Khánh Linh Đặng: Quá tệ, tính cộng trừ tổng số dư thôi cũng sai, hỗ trợ sử dụng trên fb cũng chỉ biết nói là đồng bộ hoá dữ liệu và không thèm xử lý vấn đề. Đừng tải làm gì cho bực mình thêm, tìm app khác có đầy
+
+Long Trần Văn: 1 ngày như bao ngày, đang nhập thu chi thì nó bắt đăng nhập lại do phiên đăng nhập hết hạn. Oke t đăng xuất ra và bắt đầu nhập lại, chọn đăng nhập bằng fb thì nó báo fb chưa từng dc liên kết. nhập sđt thì sdt chưa dc đăng ký, nhập mail thì nó ra tài khoản mới. oke rồi, 1 phần mềm ngu dốt.
+
+Nguyen H: Treo đầu dê bán thịt chó. Bấm đổi 2500 xu lấy 1 năm pre mà lại thành 250 xu cho 1 tháng.
+
+Đạt VCS Đặng Quốc: đang dùng thì bị out ra bắt đăng nhập lại, đăng nhập lại thì báo lỗi ko đăng nhập được. gói thì đã mua premium vĩnh viễn rồi
+
+Phan Dan Huyen: liên tục lỗi không đăng nhập được. dùng ổn định mấy năm, mới mua vĩnh viễn 1 cái là lỗi liên tục. nhắn hỗ trợ không trả lời. haiz
+
+Trang Huynh: app bị gì mà đăng nhập hoài ko đc. báo bị lỗi hoài. hồi trước dùng rất ok, nay càng ngày càng bị lag sao ấy. giờ ko biết bao giờ mới đăng nhập lại đc
+
+Sinh Dương Dinh: Tôi đã mua vĩnh viễn và thấy hơi khó dùng. giờ lỗi đồng bộ, đội ngũ misa không nhiệt tình hỗ trợ lắm. không note được
+
+qh hương hồ: tài chính nhập nhèm. nhập tiền 2 lần đã đủ mua gói 1 năm nhưng vẫn chỉ để 6 tháng
+
+Nguyễn Đức Cường: CSKH rất tệ, khuyên mọi người không nên xài. Mình đóng tiền để xài premium, tiền đã trừ nhưng app vẫn không có pre, liên hệ vào cuối tuần thì ko đc do cty nghỉ, ok chờ qua thứ 2 thì nhắn tin không phản hồi, gọi điện thì các bàn tư vấn bận. Công ty không hề tôn trọng khách hàng. Khuyên mọi người không nên dùng
+
+Hồng Ngọc Vũ: app rất kém. mua premium nhưng bị những lỗi sau 1. dữ liệu ở các máy khác nhau ko đồng bộ, đặt tên tạo 1 số khoản thu và chi ở máy này qua máy khác thành ko xác định, số dư các tk cũng lệch 2. ko thể đăng nhập bằng fb, vào bằng gmail thì bên máy khác thành 1 tài khoản mới toanh 3. nhắn tin hỗ trợ nhưng ko nhận dc hỗ trợ
+
+Nam Lương Hoài: Thật thất vọng với đội ngũ chăm sóc của cty, tôi chỉ lỡ tay khóa 1 tài khoản tích lũy, vẫn chưa xóa, vậy mà nhờ hỗ trợ qua chat mở lại tài khoản này mà 4, 5 ngày rồi vẫn chưa thực hiện, chỉ tiếp nhận ỡm ờ, đưa yêu cầu lên Facebook thì không duyệt đăng. Cái phần mềm quản chi tiêu cá nhân mà khó khăn hơn quản lý doanh nghiệp. Không lẽ bỏ thí cái tài khoản Premium này sang xài Momo!!!???
+
+Thach Hoang: app thu tiền mà cái ô hỗ trợ cũng làm láo
+
+Quân Bùi: bỏ tiền ra mua mà xài còn láo
+
+Đức Nguyễn: cập nhật xong thì cứ sau mỗi lần ghi chú là app tự thoát luôn, tự thoát app xong là tự đăng xuất luôn, đăng nhập lại thì báo sai mk, đổi mk cũng vẫn báo sai, đăng nhập bằng Gmail thì load vô tận, quá đỉnh.
+
+Viet Truong: vừa rồi bị mất toàn bộ ghi chép trong đó có những ghi chép quan trọng ( đã đồng bộ với gmail rồi vẫn bị mất) , gửi mail nhờ hỗ trợ ko thấy ai phản hồi gì luôn
+
+Ngọc Thuận Bùi: mình dùng app từ 2017 giờ quay lại đánh giá nên tối ưu cho Android, mặc dù Android khá cùi nên cũng nên giúp đỡ số ít người dùng. app hiện tại đầy đủ, nhưng có vẻ do dữ liệu mình nhiều quá nên giờ lag quá đang dùng trên fold 6 mà quá lag, không dùng được, cứ đứng máy suốt
+
+Dung Cao: đăng kí premium 1 năm, đã trừ tiền nhưng chưa cập nhật là premium. Bỏ tiền ra rồi mà vẫn bị quảng cáo.
+
+Nhàn Lâm: 1. sau khi update thì tự nhiên đổi category sang tiếng anh hết dù đặt ngôn ngữ tiếng việt?? 2. font chữ thì bé xíu, đọc muốn lé con mắt, app cũng ko cho chỉnh chế độ dark mode?? 3. giao diện không thân thiện với người dùng. đã dùng app từ 2020 nhưng sau khi update đổi giao diện xấu mù kiểu này tôi quyết định tạm biệt app 👋👋
+
+Quoc Dinh Hong: Chăm sóc khách hàng quá tệ, phải đăng ký premium mới được hổ trợ
+
+Nguyễn Thu Hằng: vào app quá lâu. còn ko mở ra đc mà dùng
+
+William Brian: mọi người đừng mua premium nhé. mình mua được 1 tháng bị kick khỏi app vào lại thì hiện là gmail chưa liên kết. giờ mình không vào được nữa rồi.
+
+Thành Nguyễn: khi trải nghiệp 1 tháng thì tháng sau tự động giá hạn, rất khó khăn để ngừng gia hạn tài khoản premium
+
+VD Mickey: cùng 1 account và sử dụng trên 2 máy khác nhau, sau khi syn kết quả 2 máy khác nhau, chứng tỏ hệ thống đồng bộ không ổn, đề nghị xem lại - Tôi sử dụng phần mềm này từ 2015, thật sự 90k không bao nhiêu tiền, tôi sẵn sàng trả phí và rất mong trả phí từ lâu rồi, nhưng số liệu thống kê và lưu trữ chưa chính xác! Ad nên xem lại. App này luôn luôn bị lỗi đồng bộ! vô cùng tệ. Và bây giờ không thể đồng bộ luôn! hết ý kiến
+
+Minh Phượng: Kết xuất bị sai số liệu, bị âm số dư (trên app thì ko âm, kết xuất ra excel bị âm giai đoạn rất nhiều)
+
+thu huong Phan: mua gói cả năm xong giờ không đăng nhập vào được? rồi có đc hoàn tiền không hay ăn cướp luôn?
+
+hien nguyen: mắc quá 2/9 80 năm mà ko giảm giá gì hết
+
+Long Win: từ hồi chạy quảng cáo trên app hay lỗi quá
+
+永沛刘: ứng dụng ko đồng bộ dc
+
+Mai Anh Vũ: Quảng cáo nhiều, giá đắt, chỉ quản lí đc 1 thẻ duy nhất. Tính năng không nổi bật. Mọi người đừng phí tiền bỏ ra 600k 1 năm mua cái này. Có nhiều app dễ dùng hơn mà free
+
+Dang An: từ tháng 6 năm 2025 thường xuyên lag, k vào đc số liệu. dùng rất khó chịu mình đang dùng bản mất phí
+
+Lan Anh Tran: Đã dùng mấy năm thấy cũng ổn nhưng đột nhiên khoá các tài khoản chi tiêu bắt upgrade lên Premium mà không báo trước. Bỏ tiền ra thanh toán xong rồi tài khoản vẫn không được cập nhật lên Premium để sử dụng. Đăng nhập thì luôn bị đơ lag.Update: Mua Premium xong không đăng nhập được vào luôn.
+
+Truong nguyen xuan: ứng dụng sau khi cập nhật cho trải nghiệm tệ, mình đã liên hệ với misa nhiều lần nhưng chỉ nhận được những lời hứa hẹn và mọi việc vẫn thế
+
+lan luyện: đang dùng bình thường bị out bắt đăng nhập lại, xong đăng nhập thì quay vòng vòng báo mạng yếu với mật khẩu sai
+
+Trang Trang: Misa thay đổi giao diện mới gây khó khăn cho việc sử dụng. chữ thì bé, k ghi được phần chi cho ai nhiều hơn 1 người .
+
+Tu Nguyen: rất vớ vẩn. dùng bản Pre mà ko ra gì từ cách hỗ trợ cho đến phần mềm
+
+CloverYD: Có fix đăng nhập app ko thì bảo ? mua premium xong rồi ko cần quan tâm gì nữa à ? nâng cấp xong lỗi ko ai hỗ trợ, đăng bài group ko duyệt ? nhắn tin page ko ai rep ?
+
+HoangZ: Ứng dụng sập r hả, không đăng nhập không đăng kí được, làm gì cũng kh được r sao vô
+
+Luc Nguyen: càng cập nhật càng lỗi, tối ngày bắt đăng nhập tài khoản lại, mà đăng nhập lại thì báo lỗi
+
+Dần: cập nhật ứng dụng lên giờ dùng chán
+
+trường văn: nhiều lúc vào chậm không truy cập được
+
+Dưỡng Tâm: Xoá tài khoản chỗ nào vậy các bạn?
+
+Jimmy Trịnh: tệ
+
+Harry Nguyen BảoBảo: giao diện mới thiếu tươi sáng, font chữ quá nhỏ. cấu hình thì không có tính năng tinh chỉnh
+
+T2N2 38 Channel: Phiên bản mới lỗi nhiều quá, update 06.06.2025, đang nhập out ra ngoài liên tục.
+
+Trương Văn Thành: trả lại giao diện cũ giùm đi. giao diện mới nhìn mờ mờ phèn không tả được
+
+Bờm Thằng: mắt đã kém còn để cỡ chữ bé tý...cáu vc
+
+sammy trương: giao diện cũ đẹp và thân thiện với người dùng hơn
+
+Kieu Anh Nguyen: dù là premium cũng không được hỗ trợ
+
+tan phat tran: Đang xài gói Pro vĩnh viễn, tự nhiên sau cập nhật ko thể nào tìm kiếm lại lịch sử thu chi. Lúc trước bấm cái kính lúp rồi gõ là ra, giờ bấm nó trơ trơ
+
+uyen hoang: Mua gói 1 tháng 25k, xong nâng cấp mua gói 1 năm. vậy mà gói 1 tháng ko tự động hủy đi, vẫn báo gia hạn gói 1 tháng, may tài khoản ko để đủ 25k ko thì cứ auto trừ phí. app làm ăn kiểu mất dạy.
+
+Đinh Hồng Hà (yMask): Ứng dụng rất ok nhưng phần thanh toán có vấn đề. Đã mua gói pre vĩnh viễn app vẫn check chưa có pre tự động thanh toán gói trước đó.
+
+TRUNG KB: cái app lửa đảo này, đã mua gói vĩnh viễn nhưng mỗi tháng vẫn trư tiền phí hàng tháng, không có cách nào để liên hệ hỗ trợ.
+
+Thủy Tiên Nguyễn Thị: quá tệ, vừa tải xong đăng ký tài khoản, sắp xếp thêm bớt nội dung cho phù hợp, bấm lưu đàng hoàng, xong thoát ra, tí vào lại app hiện "có lỗi trong quá trình đăng nhập", lỗi qq, app như loằn z, tốn 1 tiếng ngồi mò sắp xếp🙂, xoá app cho phẻ
+
+Nguyễn Hoàng (Loop): Phần gửi tiết kiệm đội test đã bao giờ test tới case tái tục gốc vài kỳ chưa vậy? Cứ qua 1 2 đợt tái tục tự gia hạn lại là tính sai bét hết cả. Chả lần nào đúng cả. Thêm thừa bản ghi toàn phải xóa thủ công với cộng lại cho hợp lý Trong khi phí thì tăng mà bug thì không thèm sửa
+
+Su Su Na: mua gói premium 3 ngày trời vẫn chưa được, gửi thông báo, gửi mail không phản hồi
+
+Linh Lê: nhắn tin cskh seen không phản hồi, mặc dù dùng premium
+
+Thắng Nguyễn Quốc: ko premium đc có 2 tk, app hám tiền
+
+Thanh Hương: Không xuất được dữ liệu, gửi phản hồi không nhận được câu trả lời
+
+Huyen Pham: Tk tích lũy tự động kết thúc trong khi chưa thanh khoản. Bên hỗ trợ cũng báo bó tay. Tự nhiên thấy mất niềm tin hẳn
+
+Nghị Dương: Đang dùng 100k/năm, tự nhiên ra gói vĩnh viễn cái tăng thành 25k/tháng, là thành 300/năm, mức giá hút máu quá vô lý, tính toán kiểu gì chả hiểu. Ngay cả dv hóa đơn và chữ ký số cũng tăng luôn, những lúc kinh tế khó khăng mà không chia sẻ cùng khách hàng gì cả, chỉ biết tăng giá để bù chi phí là dở rồi.
+
+Quyền Trân Mai: Qua tháng không thông báo tự động trừ tiền
+
+Hoàng Thị Duyên 08 12i: Lỗi đồng bộ, mất dữ liệu
+
+Hòa Mai Thanh: Nhập liệu không lưu được
+
+ANNA TRẦN LỆ 122 (ANNA): ANNALEEJ. TƯỞNG HAY NHƯNG CŨNG TẠM ĐƯỢC. PHẢI MẤT TIỀN ĐỂ MUA THÊM CÁC NÂNG CẤP MỚI. ANNALEEJ. RẤT TỆ. TỆ KINH KHỦNG KIẾP
+
+Hữu Vinh Đặng: Bị lỗi ( màn hình đen hoài ) không dùng được
+
+Nhật Đặng: hay bị log ra ngoài
+
+Hà My Phạm: Làm mất dữ liệu người dùng sau khi đồng bộ. Dù đã lần lại 4 tháng gần nhất nhưng vẫn không chỉnh được số dư đúng với thực tế
+
+Lâm Lê: Sao ko có chỗ hủy đăng ký vậy, cứ tự trừ tiền, bịp à
+
+Trung Kiên Lê: Bên app nhắn không trả lời. Không thấy hỗ trợ khi gặp sự cố
+
+Julie Au: 2 hôm nay không vào app được, bị gì thế app ơi.....
+
+Điện Trần Bá: App lag chậm, không chọn được ví chi
+
+Solana 20x: app bị gì dạo này mở lên lag đơ vcl ra vậy dev
+
+Jake Nguyễn: Đang dùng tự nhiên đòi quyền truy cập hình ảnh video, không cấp thì chập cheng lag lag out. Phần mêm đáng vất đi
+
+Tuấn Kiệt Phạm: Đang dùng tự dưng đăng xuất, đăng nhập lại thì không còn hạng mục thu chi do người dùng cài đặt. Xóa app
+
+Ý 58- Trần Thị: App hơn 1 tuầb nay bị lỗi, không fix được. Làm gián đoạn tiến độ của người dùng.
+
+Truong Nguyen: Dùng 10 năm nay. Tự dưng đòi truy cập hình ảnh. Không cho truy cập thì không dùng đc. Chắc phải xóa app thôi
+
+Hùng Liêu: Tự nhiên bản mới đòi quyền truy cập Ảnh, từ chối thì hiện liên tục lên rồi app lag ko xài được luôn. Mình chỉ có 1 góp ý đơn giản đó là Thêm tính năng gửi Thông báo nhắc nhở khi có Sổ tiết kiệm đến hạn. Vậy mà mấy năm rồi cũng ko thấy thêm. Trong khi các thông báo vô dụng như Sao bạn chưa nhập chi tiêu thì cứ hiện hòai
+
+Bình Nguyễn: Lúc đầu xài ok, về sau xuất hiện quyền truy cập hình ảnh bắt buộc thì mới cho xài
+
+Nhung Võ: Quảng cáo nhiều, đòi theo dõi và kiểm soát quản lý hình ảnh và thông tin cá nhân
+
+Nguyễn Văn Toàn: Cập nhật xong không thể gõ tiền thu chi, tôi xài bản premium
+
+Huy Hoàng Nguyễn: Cập nhật xong treo luôn. Quảng cáo nhiều mà tệ quá.
+
+Pine: App đang bị gì thế ?. Không thể sử dụng được nữa
+
+Duy Trần: CẤP QUYỀN TRUY CẬP ẢNH + VIDEO ĐỂ LÀM GÌ!?
+
+Thiều Anh Minh: App ngày càng tệ. Cập nhật số dư không đúng.
+
+le nguyen: Tự nhiên đơ ko xài dc
+
+Thao Nguyen Phuong: Dạo này app hay đơ, lag liên tục, không ghi chép được. Xóa đi tải lại thì khi đăng nhập hiện lên những ví từ xa xưa, xong treo những ví hiện tại vào premium
+
+Phan Thanh Thơ: quét hóa đơn ko nhận
+
+Hồng Nhung: Ultr vừa đăng ký gói premium không thời hạn thì ứng dụng lỗi, dữ liệu hiển thị ko đúng, gọi hỗ trợ không được😔😔😔
+
+Han Nguyen: Gần 2 tháng chưa fix được lỗi ko đồng bộ được dù đã qua vài bản cập nhật, đội IT ngồi chơi à
+
+Hiển Trần Thanh: Bữa giờ tôi bị lỗi ko đồng bộ dc. Hiện giờ mình vẫn chưa đồng bộ dc luôn @@
+
+Mạnh Hoài Trần: Như cc. Tự dưng bị đăng xuất rồi không vào lại được luôn
+
+Nana Yukishiro: Mua gói premium 1 năm, tiền thì trừ mà tk thì ko nâng cấp
+
+Đô Mã Trường: đã thanh toán tài khoản premium nhưng không sử dụng được ngay. Gửi phản hồi chưa thấy hỗ trợ
+
+Trần Minh Trang (Missnấm Trần): Quá nhiều quảng cáo khi đang sử dụng ứng dụng, gây ức chế cho người dùng
+
+Tung mai van: quảng cáo kinh khủng. bắt mình xem 2 quảng cáo 1 lúc chắc khoảng gần 1 phút mới vào được ứng dụng.
+
+Yuri: Tôi trả tiền mua gói predium sale 75k 1 năm mà sao vẫn như thường quảng cáo
+
+Thanh Tấn: sài 1 tháng tự dưng mất dữ liệu k đồng bộ được
+
+Johnney Nguyen: Chán
+
+Viec 1 Cong: Gói thuê bao chưa tới hạn thanh toán đã trừ tiền. Cũng ko thông báo trước bằng email hay app.
+
+hang dinh: Rất bực mình.nạp tiền dùng gói 1 năm. Nhưng dùng đc 3 tháng thì bị out. Ko đăng nhập lại đc dù có maill và mật khẩu. Toàn báo lỗi mạng và sai thông tin. Dùng thông tin chính xác và mạng full .
+
+Tần Phạm Huy: Lỗi phần mềm 5 hôm nay không thể sử dụng. 1. Phần mềm tự động đăng xuất tài khoản, không cho đăng nhập lại, phải đổi mật khẩu. Sau 1 ngày mới cho đăng nhập. 2. Đăng nhập vào được thì các hạng mục thu/chi bị thay đổi, xóa bỏ tùm lum không còn cá nhân hóa như lúc trước khi bị lỗi. 3. Vào nhập liệu là lỗi, phần mềm đứng luôn. Không thể thao tác bất cứ chức năng nào nữa. Bắt buộc phải tắt phần mềm và mở lại. Mở lại xong lại lỗi đứng phần mềm y chang. Đề nghị đội ngũ sớm kiểm tra, khắc phục lỗi.
+
+Yen Ngoc: Đóng tiền nâng cấp TK. Trừ phí liên tục 2 lần nhưng không nâng cấp TK. Ứng dụng lừa đảo KH
+
+Chức Nguyễn: Chỉ làm việc được đến khi app hỏi "bạn có bao tiền trong ví"
+
+Thanh Tùng Trần: Tự nhiên bắt đăng ký gói, khóa các mục tài khoản đã đăng
+
+huỳnh phước: Bị logout xong đăng nhập vô mất hết dữ liệu
+
+Nguyễn Thanh Hoà: Phần mềm dở tệ
+
+Huyen Nguyen: Sản phẩm của cty Misa tệ lắm mọi người, mua gói premium 500k mà cứ báo lỗi hoài. App chi tiêu nhỏ xíu k xong nên chắc mấy phần mềm kế toán chăm sóc khách hàng giao việc cũng tệ
+
+Dao Thanh Son: Hiện tại từ samsung s23 ultra k thể truy cập được mà k có số hotline nào hỗ trợ trong khi đã mua tài khoản trọn đời
+
+Ta ni: Phần trích xuất excel nên để cột số tiền và cột diễn tả gần nhau để dễ theo dõi
+
+Cuộc Sống Số: Lỗi đăng nhập, cái lỗi căn bản của đa số phần mềm thu chi
+
+Phạm Thị Trang: Ko xuất dữ liệu được, ko đồng bộ được... ko thêm ảnh chi tiết được
+
+Văn Bình Lâm: Giao diện tương đối ngu, đầu mục k rõ ràng, cách ghi cũng rất cứng nhắc, phân tích như k có ở bản free
+
+mai trương ngọc: Lúc mới xài ổn, hỗ trợ tốt và nhanh. Nhưng từ lúc mình đăng ký tài khoản premium không thời hạn là dịch vụ tệ hẵn, hỗ trợ rất chậm phản hồi, phản hồi như không phản hồi, phần mềm thì lỗi liên tục
+
+vinh lecong: Lúc mới đầu còn hữu ích, về sau thì thành ôn dịch
+
+Thảo KKR: Export dữ liệu ra pdf, excel không được. Đánh giá lại 1* vì quá lởm. Mỗi lần update là mất dữ liệu
+
+TBN: Scam thông tin. Từng sử dụng Misa, không prefer, tuy nhiên vẫn thấy Misa present cho HR bên Công ty? Cty giam sổ BHXH 2 năm không đóng & môi trường không ổn định. Misa có bảo mật thông tin người dùng tốt không?!
+
+Tài Phát: quảng cáo quá nhiều mà còn ko skip đc, tệ
+
+le tuyet: OK quá ok
+
+Nguyễn Việt Cường: Mình đã dùng Misa từ 2016 đến bây giờ. Rất tốt. Nhưng bây giờ misa k cho dùng những tài khoản từ thứ 3 trở lên mà mình đã mở trong thời gian có vip. Bắt buộc phải mua gói vip hàng tháng/năm mới dc tiếp tục dùng những tài khoản cũ đó. Điều này làm mình suy nghĩ dừng k dùng app nữa
+
+tuấn phạm ngọc: quảng cáo dài đến tận 30s, toàn chèn quảng cáo rác, ko bật mạng không cho đồng bộ vì không chạy được quảng cáo
+
+Thị Phương Thảo Nguyễn: Tự nhiên mất hết dữ liệu cài đặt, mục thu chi tự tạo...
+
+Khôi Black: Mình dùng tưg 2015, có vài tháng nâng Premium để tạo nhiều ví, Giờ các tài khoản quan trọng phải đăng ký premeum, minh ko dùng chuyên nghiệp nên chỉ cần dùng bản thưởng kèm quản cáo cũng đc. Giờ bắt premeum nên sẽ xoá ko dùng ứng dụng này. Cám ơn và tạm biệt.
+
+Tran Van: Tệ, hết trả phí thông thể xem nội dung các ví. Khuyên mọi người nên sử dụng app khác
+
+Aiedail Xuân Hòa: Dùng từ năm 2018, bây giờ đột ngột khóa 1 tài khoản để bắt mua premium. Không thêm tính năng mới hữu ích, lại đi khóa tính năng cơ bản. App này chắc giờ chỉ dùng khi cần xem lại chi tiêu mấy năm trước. Tôi sẽ ghi chép bằng app khác. Bye Misa
+
+Thiêm Hoàng Thị: Tự dưng đóng các tài khoản ví không báo trước, ghi quá giới hạn tạo ví bắt nâng cấp. Sao không để người ta xóa bớt ví đi mà bắt nâng cấp chứ....
+
+Sơn Nguyễn: Sau bản cập nhật thì các ví tạo lúc còn premium đều bị khoá, không dùng được. Trải nghiệm tồi tệ
+
+Duong TRAN BACH: Đang yên đang lành, bắt buộc phải lên Premium. Giới hạn tài khoản mà không báo trước cho ngưởi dùng. Quá đáng.
+
+Trần Nguyễn Quang Trung: Mình đã dùng sổ chi tiêu misa 5 năm. Càng lúc càng thấy ghét nó. Quảng cáo quá nhiều và phiền hà. Chính thức nghỉ dùng nó và qua app khác. Một lời khuyên với Admin là hãy xem lại ứng dụng. Đừng ảnh hưởng và phiền toái người dùng quá nhiều.
+
+Chế Trường Lâm (Lâm Mắt Kiếng): Mình sử dụng tài khoản MISA từ app mới viết, nay vào thấy 2 trong số các TK bị khóa vì vượt quá số lượng dùng thử, ít nhất MISA phải thông báo điều này với người dùng, mình sẽ chuyển sang ứng dụng khác.
+
+Như Quỳnh: Đang dùng mấy năm nay tự nhiên bắt nâng cấp tài khoản mà không thông báo gì. THÔI XÓA LUÔN TÌM ÁP KHÁC.
+
+Tổng Hợp Khách Hàng: Đề nghị mở lại các tài khoản đã đăng ký lúc trc, để khách hàng thu thập lại số liệu, rồi chuyển sang app khác.
+
+Le Thien: Bị khoá hết tài khoản miễn phí sau khi cập nhật và ép người dùng lên premium mà không thông báo. Tôi sẽ sử dụng ví khác.
+
+Capy Q: Tôi dùng app từ những năm 2016, hồi xưa dùng premium tạo nhiều ví, giờ cập nhật bản mới xong khóa hết ví lúc trước t tạo. Cho 1 sao và mất 1 khách hàng vĩnh viễn.
+
+Hương Phạm: Các tài khoản tạo từ trước giờ khóa hết bắt lên premium mới được dùng. Chắc muốn người dùng chuyển app khác dùng đó mà
+
+Lê Tiến Dũng: Trước đây xài free và đăng ký vip vài tháng thì cho tạo nhiều ví. Tự dưng phát hành bản cập nhật xong khoá lại hết chỉ chừa lại có 2 ví đối với tài khoản free. 1 sao
+
+Ruby Star: Cập nhập bản mới bị cắt 1 tk free, đúng áp tệ. Bắt mua mới cho xài, trong khi đang ghi chép hằnh ngày, xong cập nhập app pb mới cái khóa luôn
+
+Kiet Nguyen: cập nhật mới, thì tự nhiên khóa các tài khoản không thông báo trước, bắt mua Premium, thật vô lý
+
+Nguyễn Tuyền: Lúc nào thu phí thì nhà sx nhớ thông báo để gỡ bỏ, chứ đừng âm thầm thu nhé. Ban đầu sử dụng cho tạo 5 tk, sau giờ còn 2 tk. Đến lúc nào đó gỡ ứng dụng cũng ok.
+
+hieu's log: Tốt để quản lý tài chính cá nhân update: kỳ vậy, bắt nâng cấp tài khoản premium thì phải báo cho người sử dụng để người ta cbi chứ, đằng này khóa luôn vậy?
+
+Hoa Trúc Lam: Đã dùng gần 10 năm, qua mấy lần app cập nhật có giảm tính năng free một chút vẫn chấp nhận được. Nhưng lần này thì chịu rồi. Tôi đồng ý làm thì phải có doanh thu, lợi nhuận. Nhưng đột ngột khóa các tài khoản ví không thông báo cho người dùng để sao lưu, chỉ để lại đúng 2 ví free (tôi được để lại 2 cái hiếm khi dùng nhất, không biết người khác thì sao), cưỡng chế người dùng phải cập nhật premium để lấy dữ liệu. Như vậy thật khó chấp nhận. Vĩnh biệt Misa!
+
+KHANH Nguyen: Cách làm của Misa hiện tại: khóa các sổ của khách giống như mấy tên cướp biển. Giờ mọi ng bỏ tiền mua thì mới trả con tin, chẳng khác nào cổ xúy cho hành động ngang ngược này. Ai muốn tạo thêm sổ thì thu bao nhiêu tiền/ sổ, chứ khóa ngang kiểu này thì hết nói nổi cả 1 dàn lãnh đạo có đầu óc thiển cận. Mọi người ko nên mua nha. Hãy chọn app khác mà dùng!
+
+Thu Mai: Tôi đã dùng app này từ 2014 và có trả phí năm để dùng preminium. Nhưng từ lúc chuyển điện thoại khác thì không thể đăng nhập đc nữa. Vấn đề là vừa nộp phí cả năm xong. Rất tệ. Hotline không có, vào gửi tin nhắn chỉ nhận lại đc câu trả lời từ robot tự động. Mình đã rất trung thành và tin tưởng sẽ có thể gắn kết cùng Misa lâu dài. Vậy mà, giờ thật thất vọng.
+
+Vũ Trung Anh: dùng app cũng đc gần 10 năm nhu cầu cơ bản không muốn dùng Premium, nhưng đến nay app đã bắt phải đăng ký Premium mới sử dụng những ví đã tạo cũ, thấy như bị bắt ép sử dụng như thế này thôi đành bye bye app nhé, đánh giá 1 sao vì không thông báo trước kế hoạch thay đổi cho khách hàng cũ.
+
+Dung Thùy: Dùng từ 2014 mà giờ tự nhiên khóa hết các tài khoản bắt nâng cấp lên Premium là sao vậy
+
+luong long: Năm ngoái trả phí nâng cấp premium để thêm tài khoản, xong hết hạn, giờ bắt trả phí để dùng tài khoản tiếp.
+
+Võ Phạm Anh Đào: Giờ muốn xài phải mua premium. Không thông báo trước cho khách. Giờ thu chi bị rối hết trơn.
+
+vina dinh: Quá tệ, bắt mua nâng cấp mới cho sử dụng các dữ liệu cũ, mọi người đừng dùng
+
+trang thu: Tệ, tự động chọn tài khoản và bắt người dùng nâng cấp để thu phí.
+
+Lanh Nguyễn: Tự nhiên bảo nâng cấp lên mà ko báo trước để chuyển đổi.mình đã dùng 10 rồi.quá tệ
+
+Đô Đô: Rất tốt, rất chi tiết và đầy đủ tính năng cơ bản nhất.
+
+Tuyên Nguyễn Văn: Quá nhiều quảng cáo, trả tiền mới sử dụng mượt được
+
+Liêm Phan: Quá tệ, tự nhiên hiện premium ko thể ghi chép đc
+
+nam nguyễn hoàng: Tự dưng khóa tài khoản rồi bắt thu phí
+
+Tho Nguyenduc: Liên tục chèn quảng cáo.
+
+tân: Đã chèn qc còn đòi hút máu
+
+Hiệu Đinh Công: Lại lỗi không mở được ứng dụng
+
+Minh Trí Lê: Tự dưng đòi premium
+
+Nguyễn Minh Hoàng: Tăng phí premium 😀
+
+Quan Tran: cái app chó má càng cập nhật càng ngu, toàn bị văng tài khoản ra xong không đăng nhập lại được.
+
+Lan Vũ thị thu: Dữ liệu lưu trữ mấy năm bây giờ cho bay ra ngoài,bắt liên kết đủ loại nhưng vẫn báo lỗi.Quá thất vọng về ứng dụng
+
+thắng phạm duy: Ai định mua app thì nghiên cứu kỹ rồi hẵng mua nhé. Vì hãng không cho hoàn lại tiền đâu. Dùng thử mới được 1 giờ mà ko cho hoàn lại tiền. Làm ăn chộp giật muôn đời không khá được. Có âm sao thì cho âm sao nữa.
+
+NaDuo: Bản cập nhật lần nào cũng rất tệ. Lần thì mất hết dữ liệu ghi chú với bản ghi chứa nhiều ký tự. Bản mới nhất thì chế độ tìm kiếm bị hỏng hoàn toàn. Không hiểu nếu không tìm kiếm được thì ghi chú vào để làm gì. Dev app thì nên test cẩn thận trước khi release. Hỗ trợ thì chat bot tự động cực kỳ ngu, trả lời có như không.
+
+Monday Darling: Cứ bị lỗi đồng bộ và không share ví với ngưới khác được, báo hỗ trợ trên fanpage thì không thấy phản hồi hỗ trợ thực, lên đây đánh giá hi vọng có người hỗ trợ lỡ mua rồi chứ không chắc xóa app cho đỡ bực
+
+Đặng Ngọc Bảo Trân: Cài lại điện thoại xong không add được ảnh đính kèm hiện thị trong ghi chép, nhờ fb hổ trợ nhưng trả lời không đúng trọng tâm xong hẹn nữa tháng không giải quyết
+
+Saro Nero (Neroki): Tệ, cập nhật xong ko đăng nhập lại đc luôn, cứ báo lỗi đăng nhập thất bại, email ko tồn tại
+
+Anh Tuấn Phạm: Sao ko đăng nhập vào được. App bắt out ra rồi giờ đứng luôn
+
+nguyễn hoàng hiệp: Nhập 5 thông tin mà 3 cái quảng cáo. Dù biết quảng cáo là 1 phần doanh thu nhưng ngày càng tệ.
+
+Phuong Luu: Tính năng tất toán sổ tiết kiệm mà lỡ chọn sai ngày tất toán thì không cho sửa lại. Ứng dụng quá kém thông minh. Lại còn cho phép xóa đi giao dịch tất toán về tài khoản nhận, nhưng giao dịch tất toán ở mục sổ tiết kiệm thì không cho rollback mà vẫn nằm ở mục đã tất toán. Quá là thiếu logic. Đề nghị nâng cấp bản thông minh hơn nhé
+
+Lê Minh Đức: Thỉnh thoảng bị thoát ra không thể đăng nhập lại. Báo sai mật khẩu. Đổi mật khẩu xong cũng ko đăng nhập đc. Bực mình thật
+
+An Tam: Bắt đăng nhập lại. Bị thoát ra và giờ k vào được. T xóa app
+
+Ly Katy: Đăng nhập bằng FB. Dùng bao lâu rồi lạo báo ko liên kết dc với FB. Bó tay.
+
+Thành Công Huỳnh: cập nhật lên phiên bản mới 79.5 lỗi đóng ứng dụng liên tục không vào được.
+
+Terence Tin: Mình mua Premium nhưng không được nâng cấp, đề nghị hoàn hủy
+
+Khoảnh Khắc Ken-Tom: - Quảng cáo nhiều vl. - Mẹo cho ace muốn khi dùng không bị quảng cáo thì nên tắt wjfj và 4g trước khi vào áp này.. nhập số liệu xong thì hãy mở wjfj hoặc 4g sau đó bấm cập nhật là ok..
+
+Tiến Nhựt: Thời gian gần đây mỗi ngày vào ứng dụng là hiện lên cửa sổ điều khoản mặc dù đã đồng ý rất nhiều lần, rất rất phiền.
+
+Robert Thompson: Mình đã dùng và trải nghiệm hay lỗi , có góp ý, CSKH trả lời như không, vấn đề lỗi không ghi nhận. Mọi người nên sử dụng Ứng dụng thu chi khác tránh gây ức chế như mình.
+
+Trang: VayTotNhat.C0M: Hạn chế vì phải đăng ký premium, tính năng nhiều nhưng phải đăng ký nên không ưng lắm.
+
+Vân Mai: App lỗi đồng bộ. Đã đồng bộ vẫn lỗi. Ấn gửi lỗi cho nhà phát triển cũng lỗi? Vậy mà vẫn thu phí ng dùng?
+
+Lan Anh: Vô trang 𝐕𝐚𝐲𝟗.𝐂𝟎𝐌 vay 0% trong 9tháng nha
+
+Trương Chính: 19h20 01.04.2023 Tự văng ra hồi nào không biết rồi giờ đăng nhập không được là sao
+
+Thiên Lê Đình: Thu thập thông tin cá nhân khách hàng!!
+
+Thuy Thanh: Sửa app đi, không đăng nhập được nữa
+
+Hung Minh: nhập số tiền mặt mà ko vào được nữa
+
+Tú Cao: Đăng kí tài khoản không đồng bộ được với nhau
+
+Anh Trần Duy: Tự nhiên đang xài bình thường kêu người ta vi phạm??
+
+Lan Cao: ko đồng bộ dữ liệu được
+
+Dodge Jack: Mình cũng bị mất dữ liệu khi cài lại. Sau đó dùng thì ko kết xuất được, hình như phải mất phí
+
+Long Vũ: Vừa vô chưa xài được gì đã thấy toàn là quảng cáo. Cái quảng cáo hơn 30s k cho bỏ qua. Nể
+
+WEB: VayTotNhat.C0M: Vào trình duyệt truy cập địa chỉ 𝑽𝒂𝒚𝑻𝒐𝒕𝑵𝒉𝒂𝒕.𝑪𝒐𝒎 để 𝘃𝗮𝘆 𝟬% lãi và nhận ti.ền hỗ trợ từ Ngân Hàng.
+
+draco huynh: Phần mềm cứ báo lỗi không đồng bộ được, tiền chia xong không đúng thực tế còn làm rối não hơn, muốn nâng premium cho mất quảng cáo thử cũng không thấy chỗ nâng cấp luôn. thua!
+
+Vay 9triệu vô: VAY9.C0M: mục phân tích chi tiêu cần có khả năng loại trừ những mục cho vay cũng như những khoản thu chi không tính vào báo cáo., duoc lam
+
+Huy Nguyễn: App có lỗi khiến tôi bị khoá tài khoản. Sau đó tôi mail cho Misa thì bị báo tài khoản mail không tồn tại, vào thử trang chủ của Misa cũng không được. Có vẻ như nó đã sập?
+
+Kiếm 9tr tại: VAY9 . C0M: - Quảng cáo nhiều vl. - Mẹo cho ace muốn khi dùng không bị quảng cáo thì nên tắt wjfj và 4g trước khi vào áp này.. nhập số liệu xong thì hãy mở wjfj hoặc 4g sau đó bấm cập nhật là ok.., tran trong
+
+Võ Trần Hải Hậu: Bị lỗi không đồng bộ được mãi mà không sửa. Đăng xuất ra thì không cho đăng nhập lại. App tệ hại hết sức.
+
+Alo Bánh Kem: Đề nghị misa khắc phục lại. Mấy nay ko đăng nhập được, lúc vô được thì tất cả mục thu chi biến mất. Tài khoản premium
+
+Diệu linh Võ thị: Tại sao tôi không thể truy cập được ứng dụng misa , mong app mau giải quyết cho tôi với ạ, nếu tình hình có cải thiện tôi sẽ đánh giá lại
+
+Di Di: Không biết vì sao app không chịu lưu và cập nhật số tiền còn trong thẻ cho tôi. Tôi đã thử lại nhiều lần nhưng vẫn k có gì thay đổi cả
+
+vay 9tr vô: Vay9 . C0M: xài khá ok nhưng biểu đồ tròn thu chi ở giao diện chính toàn hiện chi không hiện thu Nên thêm tính năng cho người dùng miễn phí Nên tăng số xu nhận được qua việc đăng nhập hằng ngày và chia sẻ bạn b tran trong
+
+WEB: VayTotNhat.C0M: Bạn hãy vào trang ( 𝗩𝗮𝘆𝗧𝗼𝘁𝗡𝗵𝗮𝘁 . 𝗖𝗼𝗺 ) để vay tiền 𝟬% lãi và Kiếm tiền online uy tín ..không cần vốn.
+
+Bùi Thị Thùy Linh: Sáng giờ vô trang 𝐕𝐚𝐲𝟗.𝐂𝟎𝐌 kiếm 900k + vay 0%
+
+Cong Vu: Vô trang 𝐕𝐚𝐲𝟗.𝐂𝟎𝐌 để vay 0% + kiếm 900k
+
+Duyên Nguyễn: Vô trang 𝐕𝐚𝐲𝟗.𝐂𝟎𝐌 để vay 0% + kiếm 900k
+
+Hương Trần: Vô trang 𝐕𝐚𝐲𝟗.𝐂𝟎𝐌 để vay 0% + kiếm 900k
+
+truong vu: Vô trang 𝐕𝐚𝐲𝟗.𝐂𝟎𝐌 để vay 0% + kiếm 900k
+
+Hoàng Nhân Võ Ngọc: Không chuyển dữ liệu từ Androi sang iPhone được, hỗ trợ dịch vụ kém
+
+ĐỘ QUANG: Như cc bắt nạp vào để sử dụng Miễn phí cái cc chúng mày à
+
+Chau Huynh: Bảo chia sẻ bạn bè để lấy xu mà chả cho chỗ nhập mã :)))))
+
+dang hoang: Ứng dụng không đăng nhập được hỗ trợ khách hàng quá chậm
+
+Thùy BIDV Ngọc: Vô VayTotNhat . C0M vay 0% + kiếm 9 triệu
+
+Trang: VayTotNhat.C0M: Vay 0 % và nhận 900k vô trang Vay9 . C0M nè.
+
+Kiếm 9triệu vô: Vay9. Com: alo, Thu thập thông tin cá nhân khách hàng!!
+
+Ref ID Bonus- 4110ᒿᒿᒿ5: Vào FBVAY . C0M mà vay, mình vay rồi ok lắm
+
+Ngọc: Ko bắt đầu sử dụng được, không biết tại sao
+
+Quỳnh Phạm: Đừng vay ở đây, vào VAY9 . C0M mà vay
+
+Oanh VCB Kiều: Đừng vay ở đây, vào VAY9 . C0M mà vay
+
+Trang web: Vay9.C0M: Gõ liền trang (Vay9. C0M) vay 0% ngay
+
+Văn Đạt Phoòng: App như cc, mới tải về đã lỗi rồi
+
+Ref ID bonus- 4110ᒿᒿᒿ5: Dô ngay Vay9 . C0M vay OK + nhan 900K
+
+thúy hạnh cấn: Khóa tk vô lý " vi phạm..." chả rõ vi phạm gì
+
+Kiều Oanh: Vay Online 0% vô VAY9. C0M
+
+Bùi Anh Tuấn: Vô VAY9 . C0M vay ngon nha
+
+dao ngoc tu: Không tiện , vì không dùng được trên pc
+
+Bim Bim: Nhiều qc
+
+Trang web: VayTotNhat.C0M: Vô trang 𝐕𝐚𝐲𝐓𝐨𝐭𝐍𝐡𝐚𝐭.𝐂𝟎𝐌 để vay 0% và nhận 840k
+
+Trang: VayTotNhat.C0M: Vô trang 𝐕𝐚𝐲𝐓𝐨𝐭𝐍𝐡𝐚𝐭.𝐂𝟎𝐌 để vay 0% và nhận 890k
+
+Trang web: VayTotNhat.C0M: Vào đúng trang 𝐕𝐚𝐲𝐓𝐨𝐭𝐍𝐡𝐚𝐭.𝐂𝟎𝐌 vay 0% và 790k free
+
+Thanh Long Tran: Ứng dụng không biết sao lỗi chuyển qua tiếng anh hết. Mặc dù đã chọn ngôn ngữ là tiếng việt vẫn không chuyển lại được. Chán
+
+Điện Lạnh Cường Thịnh (Lê Cơ): Cùi bắp, không có hỗ trợ kỹ thuật trực tiếp, quên mật khẩu chỉ lòng vòng, tổng đài 19008617 lại của bất động sản Vinhomes
+
+Minh Quang: Ứng dụng tính toán như b luồi. Ghi chép ngày nào đồng bộ giữ liệu ngày đấy rồi một thời gian sau lại báo hàng trăm dữ liệu chưa được đồng bộ. Xong đồng bộ lại cả ngày cũng không được....?
+
+Anh Mochi: Ms dùng thì ok đấy xong tự dưng 1 ngày đẹp trời vào mất hết sạch dữ liệu,cọc thật sự đấy, k bao giờ dùng nữa, như dở hơi
+
+Hoa Pham: Chuyển dữ liệu sang đthoai khác cái bị khóa luôn tk ntin hỏi thì chả phản hồi gửi cho 1 đg link group ko vào đc. Bao ghi chú mất sạch. Bó tay
+
+Hoàn Đặng: Suốt ngày đăng xuất làm mất giữ liệu mất tài khoản. Đồng bộ hoá nhiều khi lỗi. Mở app lên lâu.
+
+Nguyễn Tùng Dương: Không thể xuất khẩu dữ liệu, không thể liên hệ trợ giúp trên ứng dụng. Có quá nhiều bug nhưng không fix
+
+Lê Hồng Đặng: Chỉ nhập thông tin thu chi hàng ngày, và đồng bộ, mà cứ thông báo vi phạm quy định. Không rõ lý do vi phạm là gì. Nếu vi phạm thì ko nên hiện chức năng để thực hiện. Và hiện tại tài khoản đã bị khóa. Gửi mail cho kỹ thuật thì không nhận được phản hồi. Xài lâu rồi, giờ phải bỏ, sử dụng app khác.
+
+chien truongquyet: Hữu ích, nhưng không nâng cấp lên được cứ lằng nhằng không biết mua với thanh toán làm sao để nâng cấp nên làm mất thời gian của người sủa dụng
+
+Trang web: VayTotNhat.C0M: Vào trang 𝐕𝐚𝐲𝐓𝐨𝐭𝐍𝐡𝐚𝐭.𝐂𝟎𝐌 vay 0% & nhận 390k free
+
+Trang web: VayTotNhat.C0M: Vào trang 𝐕𝐚𝐲𝐓𝐨𝐭𝐍𝐡𝐚𝐭.𝐂𝟎𝐌 vay 0% & nhận 500k free
+
+Trang web: VayTotNhat.C0M: Vào trang 𝐕𝐚𝐲𝐓𝐨𝐭𝐍𝐡𝐚𝐭.𝐂𝟎𝐌 vay 0% và 790k free
+
+Trang web: VayTotNhat.C0M: Vào trang 𝐕𝐚𝐲𝐓𝐨𝐭𝐍𝐡𝐚𝐭.𝐂𝟎𝐌 vay 0% và 790k free
+
+guangming To: Nhà cung cấp không cho thanh toán bản premium (1 năm) qua CH Play lẫn Itunes (chỉ có thể giao dịch chuyển khoản trực tiếp qua TK NH). Trong khi đó bản premium tháng (19k) vẫn thực hiện được. Đã liên hệ nhưng lại phản hồi cho lỗi thanh toán phía CHPlay, sau đó chuyển thông tin cho kỹ thuật và không thấy phản hồi nữa.
+
+Mến Vương: Tại sao tôi đăng ký thành công rồi khi nhập lại email hoặc số điện thoại mật khẩu đúng như lúc đăng ký mà trên app lại báo email không tồn tại số điện thoại không tồn tại và mật khẩu sai
+
+Thanh Mai Phạm: Dùng đc một time thì tự dưng kh vào đc ad xem lại xem ntn đi ạ dùng ứng dụng rất tiện mỗi tội hay lag và bh là kh vào đc ạ
+
+Trang web: VayTotNhat.C0M: Vào trang 𝐕𝐚𝐲𝐓𝐨𝐭𝐍𝐡𝐚𝐭.𝐂𝟎𝐌 vay 0% nhận 890k
+
+Trang web:: Vào trang 𝐕𝐚𝐲𝐓𝐨𝐭𝐍𝐡𝐚𝐭.𝐂𝟎𝐌 vay 0% nhận 890k
+
+Trang web: VayTotNhat.C0M: Lưu ý, vô trang 𝑽𝒂𝒚𝑻𝒐𝒕𝑵𝒉𝒂𝒕 để vay 0% và nhận 890k..
+
+Ngọc Linh 9A: Sáng giờ vô trang 𝐕𝐚𝐲𝟗.𝐂𝟎𝐌 kiếm 900k + vay 0%
+
+Thùy Trang BIDV: Vay 0% tới 9 tháng thì vô trang 𝐕𝐚𝐲𝟗.𝐂𝟎𝐌 ó
+
+Dũng Phan: Sáng giờ vô trang 𝐕𝐚𝐲𝟗.𝐂𝟎𝐌 kiếm 900k + vay 0%
+
+Linh Lê: Sáng giờ vô trang 𝐕𝐚𝐲𝟗.𝐂𝟎𝐌 kiếm 900k + vay 0%
+
+Ngoc Lan: Vô trang 𝐕𝐚𝐲𝟗.𝐂𝟎𝐌 vay 0% trong tháng 11
+
+Thu Ánh: Vô trang 𝐕𝐚𝐲𝟗.𝐂𝟎𝐌 vay 0% tới nhanh 199
+
+Ngọc An: Vô trang 𝐕𝐚𝐲𝟗.𝐂𝟎𝐌 vay 0% tới tận 9 tháng
+
+Lan Anh: Vay 0% tới 9 tháng thì vô trang 𝐕𝐚𝐲𝟗.𝐂𝟎𝐌
+
+Trang web: VayTotNhat.C0M: Vô trang 𝑽𝒂𝒚𝑻𝒐𝒕𝑵𝒉𝒂𝒕 vay 0% nhận 590k free ngay
+
+Trang web: VayTotNhat.C0M: Vô trang 𝑽𝒂𝒚𝑻𝒐𝒕𝑵𝒉𝒂𝒕 vay 0% nhận 590k free ngay
+
+Trang web: VayTotNhat.C0M: Vô trang 𝑽𝒂𝒚𝑻𝒐𝒕𝑵𝒉𝒂𝒕 vay 0% nhận 590k free ngay
+
+Trang web: VayTotNhat.C0M: Vô trang 𝑽𝒂𝒚𝑻𝒐𝒕𝑵𝒉𝒂𝒕 vay 0% nhận 590k free ngay
+
+Trang web: VayTotNhat.C0M: Vào 𝐕𝐚𝐲𝐓𝐨𝐭𝐍𝐡𝐚𝐭.𝐂𝟎𝐌 vay 0% & nhận 690k free.
+
+Trang web: VayTotNhat.C0M: Vào 𝐕𝐚𝐲𝐓𝐨𝐭𝐍𝐡𝐚𝐭.𝐂𝟎𝐌 vay 0% & nhận 980k free.
+
+Hai Minh: Ứng dụng như qq , đk xong vào lại thì ko hoạt động , làm mất thời gian
+
+Trang: VayTotNhat.C0M: Vay 0% tới 9 tháng thì vô trang 𝐕𝐚𝐲𝐓𝐨𝐭𝐍𝐡𝐚𝐭 ó
+
+Trang web: VayTotNhat.C0M: Vô trang 𝑽𝒂𝒚𝑻𝒐𝒕𝑵𝒉𝒂𝒕 vay vốn 0% nhận 780k free.
+
+Trang web: VayTotNhat.C0M: Vô trang 𝑽𝒂𝒚𝑻𝒐𝒕𝑵𝒉𝒂𝒕 vay vốn 0% nhận 780k free.
+
+Trang Vay9.C0M: Vô trang 𝐕𝐚𝐲𝟗.𝐂𝟎𝐌 vay 0% trong 2022
+
+Hạnh Ninh Thị: Không thể đồng bộ dữ liệu từ cuối tháng 5 dù mạng internet bình thường
+
+hạnh phạm bích: Cột tài khoản Chỉ cho tạo 2 tk đến tk thứ 3 bắt đóng phí.
+
+Huy Nguyen: Tự ý gia hạn nâng cấp 89 000 vnd .từ tài khoản momo
+
+Huyền Trang Tạ: Mới đăng ký tài khoản, đăng nhập vô đã bị lỗi
+
+tracey melfi: Thật thì trang KTIEN . VN có kiem tien free
+
+Ngoc Tuyen: vào liền KTIEN . VN nhận 800k nha ca nha
+
+ID Bonus- AABB9: Vô trang VAYTOTNHAT để vay 0 lãi & kiếm tiền 0 vốn
+
+Hà Minh Huân: Tại sao tự nhiên không đồng bộ được
+
+Thị mỹ duyên Triệu: 𝐕𝐚𝐲𝟗.𝐂𝟎𝐌
+
+hương nguyễn: Gói premium mà xoay ghê quá
+
+Bella Nguyen: Không nâng cấp premium được
+
+Sess Kakashi: Nhập số tiền xong ko load tiếp
+
+Thúy Đỗ: Qua khó dùng
+
+Anh Thang: hiện tại bản cập nhập máy mình không ghi được như trước nữa, mất luôn dấu "+" để ghi thêm các khoản chi mới, máy mình là google pixel 4a 5g, mong npt sớm phản hồi
+
+Tuấn CaNon: Tiền đã thu nhưng app vẫn báo là đang dùng bản free, thắc mắc lên fanpage thì bị xoá bài.
+
+Diệp Mỹ Linh Trâm: Liên tục bị mất dữ liệu chi tiêu hàng tháng, liên hệ bên misa hỏi đáp thì không giải quyết được vấn đề, dùng 2 tháng mỗi tháng đều mất sạch thông tin
+
+B. 028193: App bị lỗi, bình thường vô ko sao. Hôm nay vô bắt đăng nhập lại mà vẫn ko đăng nhập được. Tháng nào cũng trả 19k mà làm ăn gì kì vậy?
+
+Anh Phong Vũ: Mất tiền nâng cấp Premium mà không đồng bộ được số tiền với ViettelPay, chỉ hiển thị được cái logo
+
+Trung Trần: App update xong lỗi ko dùng đc. Mua premium xong ko dùng đc. Hỏi support thì bảo chờ. Chả hiểu chờ bao lâu
+
+Đăng Hồ văn: Trải nghiệm ko tốt ,đừng trải về .hút máu người dùng .với chiêu trò
+
+Hoàn Nguyễn Công: Cập nhật bản mới thì mất hết dữ liệu ghi chép là sao nhỉ
+
+TÂN DƯ: Quảng cáo thì nhiều . App cùi
+
+gia đình đồ chơi: Muốn xem lịch sử tiền tìm mãi k đc. K xem và sử dụng quản lý đc thẻ atm Mua phí sử dụng thì lưu đc dữ liệu. Hết hạn k mua thì không cho lưu dữ liệu.
+
+Nhung Bui: App tệ quá, đăng kí tài khoản chờ mãi không thấy gửi mã xác thực, tốn thời gian
+
+Reddy Đức Anh: Lâu lắm mới dùng mà update bản mới nhất còn ko vào đc app
+
+Nguyễn Đình Minh: cứ báo lỗi,không đăng nhập được
+
+Nguyên Nguyên: Yêu cầu nhập tt cá nhân quá nhìu
+
+Cao Thị Quỳnh Nga Tổ 1: Ko thể tạo ví được 👛
+
+Trinh Nguyen: Sài cũng ok. Nhưng mà sau mỗi lần nhập xóa đi thì nó lại cộng con số đó lên. Làm v mình thấy không sực tế lắm nhìn số rối mắt. Mà k chân thực
+
+Lê Ngọc Chi: Tự nhiên bị mất hết dữ liệu là sao. Giờ làm sao để lấy lại dữ liệu cũ . giờ không cho g đăng nhập bằng Facebook thì cũng chịu. Ức chế quá, dùng mấy năm rùi mà giờ mất hết dữ liệu cũ , thử hỏi có bực mình ko
+
+Thuy Dung Nguyen: Dữ liệu bị sai khi chuyển thiết bị. Đã làm theo các cách cskh hướng dẫn không có tác dụng. Quá tệ. Mọi người nên tìm app khác để ghi chép và bảo vệ dữ liệu đã ghi chép
+
+Cần Lù: Vừa dk xong kêu tên đăng nhập hoặc mk k đúng. Mọi người k nên tải về làm j cho nặng máy.
+
+Đỗ Thị Mai Thơ: Tự dưng bắt login và phải làm nhiều lần sau đồng bộ. Giờ thì mất luôn dữ liệu. Đã trả phí mua App. Gặp ai để lấy lại dữ liệu giờ. Đã liên hệ qua mail nhưng không ai trả lời.
+
+Nguyễn Lâm Thọ: Bắt nhập mã kích hoạt trong vòng 1 phút, nhưng đến giây thứ 59 mới nhận được mã kích hoạt qua mail thì nhập bằng niềm tin à. Dẹp
+
+Quỳnh Phạm: Gầy đây app lỗi cực kì, dùng 3 năm bao nhiêu dữ liệu chi tiêu mà bây giờ app không cho đăng nhập tài khoản facebook nữa mất hết luôn rồi. Hy vọng được sửa sớm
+
+Hân Ngọc: tự dưng đang dùng ngon lành. đùng cái bắt đồng bộ. nhưng không đồng bộ dc. còn chỗ nhận xu hàng ngày. ấn vào số xu là màn hình trắng xong báo lỗi ứng dụng. chán ghê
+
+quan quynh: Misa chơi trò gì vậy? T đã mua 1 năm sd app nhưng nay k cho đăng nhập,báo k đồng bộ được r cho t out luôn. Ủa chứ lưà thanh toán ạ ??😆😆
+
+Phuc Vu Thi: Sao đang dùng tiếng việt app nhảy phát sang tiếng anh và giờ không biết lối nào mà lần luôn
+
+Quan, Kieu Tien: App liên tục báo chưa đồng bộ. Bấm hoài vẫn báo đỏ như vậy. Ức chế.
+
+Hồng Trinh Võ Thị: Đăng xuất xong. Đăng nhập vô ko đc cứ báo lỗi. Bực mình quá
+
+Thuận Huỳnh: Yêu cầu hỗ trợ cũng không trả lời tin nhắn mặt dù đã mua gói cao cấp
+
+Đinh Quang Toàn: App hôm nay bắt out ra để đồng bộ nhưng lại không cho login lại
+
+Quang Pham: phiên bản mới nhất k đồng bộ được dữ liệu , k xuất dữ liệu ra được ?
+
+chen ahn: Đăng nhập bằng tài khoản Facebook, cứ báo lỗi, không đăng nhập được là sao thế ???
+
+Hoàng Oanh: Vừa tải về đăng nhập thì báo lỗi. Thất vọng
+
+Loan Bùi: Quá nhiều quảng cáo
+
+Hoang Sang Phan: Hiện tại mình đang dùng gói premium mà ko thể scan tin nhắn được. Thất vọng
+
+Dnine St: Đã mua premium rồi mà vẫn quảng cáo
+
+Bờ Vai Nghiêng Nắng: Vẫn tin dùng ứng dụng,nhưng tại sao cứ tự cập nhập r xóa sạch dữ liệu cũ dù đã đồng bộ thường xuyên.Lần thứ 3 bị deleta data thề sẽ xóa
+
+hieu minh: Hồi trước dùng rất tốt, bây giờ chèn quảng cáo che cả màn hình k thao tác được.
+
+Nguyễn An: Có phải vì t không nạp tiền mà cắt mất tài khoản của t đúng không. Có muốn cắt thì cũng phải thông báo trước một cái chứ. Tạm biệt và éo gặp lại
+
+Quang Nhơn Hà: Tài khoản thấu chi, vay và cho vay không có phần tiền lãi?
+
+Anh Hoàng: Quảng cáo nhiều, khuyên mọi người k nên xài
+
+Thong Nguyen: Toàn báo lỗi đăng nhập
+
+Pro Ngọc Anh: lỗi suốt
+
+Huỳnh Thái Loan: Bẫy người tiêu dùng xong kêu rất xl vì bất tiện, xong thôi hết
+
+daily life: Thu phí là hỏng rồi
+
+K Búp: Khó xài
+
+Nhat Vo: Lúc đăng ký thì thông báo lỗi, nhấp lại thì kêu đã có tài khoản và cần xác nhận email, check mail thì ko thấy mã kích hoạt, chuyển sang kích hoạt bằng số điện thoại thì xoay mất 1 phút xong lại thông báo lỗi. App quá tuyệt vời, 1 sao khích lệ luôn!!!!
